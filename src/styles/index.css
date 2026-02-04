@@ -1,11 +1,35 @@
-/* 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+.container {
+    width: 100%;
+    padding: 3%;
+    padding-left: 30vh;
+    display: flex;
+    justify-content: center;
+}
 
-*/
+.box {
+    width: 30vw;           
+    max-width: 300px;      
+    min-width: 150px;       
+    background-color: black;
+    border-radius: 10px;
+    padding: 1%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.light {
+    width: 20%;
+    aspect-ratio: 1/1;  
+    border-radius: 50%;
+}
+
+.red {background-color: red}
+.yellow {background-color: yellow}
+.green {background-color: green}
